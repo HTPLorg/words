@@ -1,0 +1,17 @@
+<htpl>
+  <func name="word_count" params="s: string" returns="number">
+    <var name="t" value="str_trim(s)" />
+    <if cond="t == ''">
+      <return value="0" />
+    </if>
+    <return value="len(str_split(t, ' '))" />
+  </func>
+
+  <func name="reading_time_minutes" params="s: string" returns="number">
+    <return value="math_ceil(word_count(s) / 200)" />
+  </func>
+
+  <func name="sentence_count" params="s: string" returns="number">
+    <return value="len(str_split(s, '.')) - 1" />
+  </func>
+</htpl>

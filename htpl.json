@@ -1,0 +1,6 @@
+{
+  "description": "Word counting and reading time for HTPL programs.",
+  "main": "gadget.htpl",
+  "name": "words",
+  "version": "0.1.0"
+}
