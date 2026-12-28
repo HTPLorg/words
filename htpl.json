@@ -1,6 +1,7 @@
 {
   "description": "Word counting and reading time for HTPL programs.",
+  "license": "LicenseRef-MITNC-1.0",
   "main": "gadget.htpl",
   "name": "words",
-  "version": "0.1.0"
+  "version": "0.1.1"
 }
